@@ -33,6 +33,7 @@ flavourcraft-labs/
 ├── context/                  # Global React Context providers (e.g., CartContext.tsx)
 ├── lib/
 │   ├── api/                  # Typed API fetchers & Server Actions grouped by domain
+|   ├── hooks/                # Custom React hooks (e.g., useDebounce.ts, useLocalStorage.ts)
 │   ├── types/                # Shared TypeScript interfaces and types
 │   └── utils/                # Pure helper functions and validation schemas
 └── public/                   # Static assets (images, icons)
@@ -43,6 +44,7 @@ flavourcraft-labs/
 - **Keep `app/` thin:** Only place Next.js routing files (`page.tsx`, `layout.tsx`, `loading.tsx`, `error.tsx`, `route.ts`, `icon.tsx`) inside `app/`.
 - **Group by domain in `components/` and `lib/`:** Place feature-specific files in subfolders (e.g., `components/recipes/`, `lib/api/recipes.ts`) rather than dumping everything into the top-level folder.
 - **Use `@/*` path aliases:** Always import from `@/components/...` or `@/lib/...` instead of deep relative paths (`../../`).
+- **Keep custom hooks in `lib/hooks/`:** Place reusable custom hooks (named in `camelCase` with a `use` prefix, e.g., `useCart.ts`) inside `lib/hooks/`.
 
 ---
 
